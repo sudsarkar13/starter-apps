@@ -59,3 +59,7 @@ Replace `your-project-name` with the name of your project.
 |            |         | - Updated package.json to include "type": "module"                                           |
 | 2024-03-17 | 1.0.1   | - Initial release of create-next-app-shadcn                                                  |
 |            |         | - Basic functionality to create Next.js app with shadcn/ui                                   |
+
+## License
+
+MIT licensed. See [LICENSE](LICENSE).
